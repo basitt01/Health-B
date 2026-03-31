@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+
+# Env files
+.env
+*.toml
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
